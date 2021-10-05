@@ -1,4 +1,3 @@
-# Setup 
 First, add GGRS to your dependencies:
 
 ```toml
